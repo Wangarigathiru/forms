@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="widthdevice-width, initial-scale=1.0" />
+    <title>Secret Message Revealer</title>
+    <h1>Welcome student</h1>
+  </head>
+  <body>
+    <div class="container">
+      <div class="row">
+        <p id="message">Click a button to reveal a message!</p>
+      </div>
+    </div>
+
+    <button
+      onclick="
+        document.getElementsByTagName('p')[0].innerHTML =
+          '<h2>Javascript is powerful</h2>'
+      "
+    >
+      innerHTML
+    </button>
+    <button
+      id="l_1"
+      onclick="
+        document.getElementById('l_1').innerText = '<h2>This is inner text</h2>'
+      "
+    >
+      innerText
+    </button>
+    <button>text content</button>
+    <script src="assets\script.js"></script>
+    <!-- <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script> -->
+  </body>
+</html>
